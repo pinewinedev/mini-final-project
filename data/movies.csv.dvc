@@ -1,0 +1,5 @@
+outs:
+- md5: d390a10dda2465c4c33b6febccf100fc
+  size: 10020
+  hash: md5
+  path: movies.csv
